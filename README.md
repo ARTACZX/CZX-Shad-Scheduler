@@ -29,7 +29,7 @@
 pkg update && pkg upgrade -y
 pkg install python git -y
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ARTACZX/CZX-Shad-Scheduler
 cd CZX-Shad-Scheduler
 
 python -m venv .venv
